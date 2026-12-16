@@ -416,7 +416,7 @@ function M.start()
       M.attach()
     end,
   })
-  vim.api.nvim_create_autocmd("WinScrolled", {
+  vim.api.nvim_create_autocmd({ "WinScrolled", "BufReadPost" }, {
     group = group,
     callback = function(ev)
       M.update()
